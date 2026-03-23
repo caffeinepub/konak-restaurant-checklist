@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 1rem;
+    /* page bg: #F4F3F0 warm off-white */
+    --background: 0.967 0.006 80;
+    /* navbar: #F1E9D7 */
+    --navbar: 0.943 0.025 80;
+    /* card bg: #F6F1E6 creamy */
+    --card: 0.958 0.02 85;
+    --card-foreground: 0.16 0 0;
+    /* primary teal: #1F6B6B */
+    --primary: 0.45 0.08 196;
+    --primary-foreground: 0.985 0 0;
+    /* text */
+    --foreground: 0.16 0 0;
+    --muted: 0.93 0.01 80;
+    --muted-foreground: 0.5 0 0;
+    --popover: 0.958 0.02 85;
+    --popover-foreground: 0.16 0 0;
+    --secondary: 0.93 0.015 80;
+    --secondary-foreground: 0.16 0 0;
+    --accent: 0.93 0.015 80;
+    --accent-foreground: 0.16 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.89 0.015 80;
+    --input: 0.89 0.015 80;
+    --ring: 0.45 0.08 196;
+    --success: 0.55 0.14 155;
+    --success-foreground: 0.985 0 0;
+    --danger: 0.577 0.245 27.325;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.943 0.025 80;
+    --sidebar-foreground: 0.16 0 0;
+    --sidebar-primary: 0.45 0.08 196;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.93 0.015 80;
+    --sidebar-accent-foreground: 0.16 0 0;
+    --sidebar-border: 0.89 0.015 80;
+    --sidebar-ring: 0.45 0.08 196;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+}
